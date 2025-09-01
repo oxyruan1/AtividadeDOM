@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 24px;
+            border: 1px solid black;
+            width: 300px;
+            background-color: lightblue;
+        }
+
+        button {
+            border-radius: 3px;
+            background-color: blue;
+            color: white;
+            padding: 5px;
+        }
+    </style>
+
+</head>
+
+<body>
+    <h1>Alterando Páragrafo e mudando cor (DOM)</h1>
+    <div class="container">
+        <button onclick="altParagrafo()">Alterar Parágrafo</button>
+        <button onclick="mudarCor()">Mudar Cor</button>
+        <p id="msg">Eu amo JavaScript!</p>
+    </div>
+
+    <script>
+            let text = document.getElementById('msg')
+        function altParagrafo() {
+            text.innerHTML = 'Eu amo DOM!';
+        }
+          function mudarCor() {
+            text.style.color = 'blue';
+        }
+        
+    </script>
+
+</body>
+
+</html>
